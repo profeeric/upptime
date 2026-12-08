@@ -103,11 +103,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/doctrix.es.ico",
     "slug": "doctrix",
     "status": "down",
-    "uptime": "92.26%",
-    "uptimeDay": "99.97%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "98.45%",
-    "uptimeYear": "90.31%",
+    "uptime": "92.24%",
+    "uptimeDay": "91.94%",
+    "uptimeWeek": "98.85%",
+    "uptimeMonth": "98.18%",
+    "uptimeYear": "90.29%",
     "time": 814,
     "timeDay": 0,
     "timeWeek": 752,
@@ -154,7 +154,7 @@
       "2026-07-24": 10,
       "2026-11-16": 660,
       "2026-11-15": 20,
-      "2026-12-08": 0
+      "2026-12-08": 116
     }
   }
 ]
